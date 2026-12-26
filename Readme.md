@@ -87,7 +87,7 @@ SMS_Spam_Detection/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone 
+git clone :https://github.com/srudhyasankaranarayanan/SMS-Spam-Detection-Using-Machine-Learning
 ```
 
 ### Step 2: Open the Project Folder
